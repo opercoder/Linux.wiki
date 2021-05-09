@@ -1,1 +1,1 @@
-sd
+[Files and dirs](https://github.com/opercoder/bash/wiki/Files-and-dirs)
