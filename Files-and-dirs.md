@@ -10,3 +10,7 @@ if ! [ -f /path/to/file ]; then
 echo 'No file'
 fi
 ```
+**Delete the first line from the file (Удалить первую строку из файла и сохранить файл):**
+``` bash
+sed -i '1d' filename
+```
